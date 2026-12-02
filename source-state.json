@@ -1,9 +1,9 @@
 {
-  "lessons_plan_sha256": "7e9a89e2defa72b6710343bab3514b95b68b67fb0b78e1f6583e56b1d6cfd225",
+  "lessons_plan_sha256": "adb6717e808df181b8def7ad4e5852a7a435cf342815f41be5b2d4a04fb9501e",
   "faculty_sources": [
     {
       "url": "https://corsidilaurea.uniroma1.it/en/course/33430/attendance/timetable",
-      "sha256": "25ca0d35fb2884eaa10d48de27a17930bf8c73e4bf208c6222446718cc56f5f1"
+      "sha256": "9c48efb8c892b3f4c7baa9e18a7b1ce413e7d64da343580587babc038bca7e34"
     }
   ],
   "courses_found": {
